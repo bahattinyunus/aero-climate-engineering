@@ -117,3 +117,7 @@ Bu projenin arkasındaki mühendislik ve bilimsel detayları daha derinden incel
 
 ---
 *Bu proje, otonom sistemler ve ileri teknoloji optimizasyonları üzerine çalışan **Meta-Engineering Research Lab** bünyesinde açık kaynak topluluğu için başlatılmıştır.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
